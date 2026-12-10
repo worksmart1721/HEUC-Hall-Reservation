@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - HEUC Hall Reservation</title>
+    <link rel="stylesheet" href="css/admin-styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>HEUC Admin</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#overviewSection" class="nav-item active">
+                    <span>📊</span> Overview
+                </a>
+                <a href="#bookingsSection" class="nav-item">
+                    <span>📅</span> Bookings
+                </a>
+                <a href="#hallsSection" class="nav-item">
+                    <span>🏛️</span> Manage Halls
+                </a>
+                <a href="#calendarSection" class="nav-item">
+                    <span>📆</span> Calendar
+                </a>
+                <a href="#customersSection" class="nav-item">
+                    <span>👥</span> Customers
+                </a>
+                <a href="index.html" class="nav-item">
+                    <span>↩</span> Customer Page
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Hall Reservation Dashboard</h1>
+                <div class="user-info">
+                    <span>Welcome, Admin</span>
+                </div>
+            </header>
+
+            <!-- Overview Section -->
+            <section id="overviewSection" class="content-section active">
+                <h2>Overview</h2>
+                <p class="empty-state">No dashboard data available.</p>
+            </section>
+
+            <!-- Bookings Section -->
+            <section id="bookingsSection" class="content-section">
+                <h2>Bookings</h2>
+                <p class="empty-state">No booking records available.</p>
+            </section>
+
+            <!-- Halls Management Section -->
+            <section id="hallsSection" class="content-section">
+                <h2>Manage Halls</h2>
+                <p class="empty-state">No hall records available.</p>
+            </section>
+
+            <!-- Calendar Section -->
+            <section id="calendarSection" class="content-section">
+                <h2>Booking Calendar</h2>
+                <p class="empty-state">No calendar data available.</p>
+            </section>
+
+            <!-- Customers Section -->
+            <section id="customersSection" class="content-section">
+                <h2>Customer Records</h2>
+                <p class="empty-state">No customer records available.</p>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login - HEUC Hall Reservation</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>HEUC Hall Reservation</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#halls">Halls</a></li>
+                <li><a href="index.html#booking">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="account-page">
+        <div class="account-container account-container-narrow">
+            <h1 class="section-title">User Login</h1>
+            <p class="account-intro">Sign in to your account.</p>
+
+            <section class="account-card" aria-labelledby="user-login-title">
+                <h2 id="user-login-title">Sign In</h2>
+                <form action="admin.html" method="get">
+                    <div class="form-group">
+                        <label for="user-login-identifier">Email or username</label>
+                        <input type="text" id="user-login-identifier" autocomplete="username" pattern="admin" title="Enter admin for the demo dashboard." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="user-login-password">Password</label>
+                        <input type="password" id="user-login-password" autocomplete="current-password" required>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="submit">Sign In</button>
+                    </div>
+                </form>
+
+            </section>
+            <p class="account-link"><a href="register.html">Create a new account</a></p>
+        </div>
+    </main>
+</body>
+</html>

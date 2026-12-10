@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account - HEUC Hall Reservation</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <h2>HEUC Hall Reservation</h2>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#halls">Halls</a></li>
+          <li><a href="account.html">User Login</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="account-page">
+      <div class="account-container account-container-narrow">
+        <h1 class="section-title">Create an Account</h1>
+        <p class="account-intro">Register as a new user.</p>
+
+        <section class="account-card" aria-labelledby="register-title">
+          <h2 id="register-title">Registration</h2>
+          <form>
+            <div class="form-group">
+              <label for="register-first-name">First name</label>
+              <input
+                type="text"
+                id="register-first-name"
+                name="first-name"
+                autocomplete="given-name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="register-middle-name">Middle name</label>
+              <input
+                type="text"
+                id="register-middle-name"
+                name="middle-name"
+                autocomplete="additional-name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="register-last-name">Last name</label>
+              <input
+                type="text"
+                id="register-last-name"
+                name="last-name"
+                autocomplete="family-name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="register-email">Email address</label>
+              <input
+                type="email"
+                id="register-email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="register-password">Password</label>
+              <input
+                type="password"
+                id="register-password"
+                name="password"
+                autocomplete="new-password"
+                minlength="8"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="confirm-password">Confirm password</label>
+              <input
+                type="password"
+                id="confirm-password"
+                name="confirm-password"
+                autocomplete="new-password"
+                minlength="8"
+                required
+              />
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="button">Register</button>
+            </div>
+          </form>
+        </section>
+        <p class="account-link">
+          <a href="account.html">Already registered? Sign in</a>
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

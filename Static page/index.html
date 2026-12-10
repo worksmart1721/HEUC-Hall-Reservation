@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEUC Hall Reservation System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>HEUC Hall Reservation</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#halls">Halls</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="account.html">User Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to HEUC Hall Reservation System</h1>
+            <p>Book your perfect hall for weddings, meetings, seminars, and other events</p>
+            <a href="#halls" class="btn btn-primary">View Available Halls</a>
+        </div>
+    </section>
+
+    <!-- Halls Section -->
+    <section id="halls" class="halls">
+        <div class="container">
+            <h2 class="section-title">Our Halls</h2>
+            <div class="halls-grid">
+                <!-- Main Hall -->
+                <div class="hall-card">
+                    <div class="hall-image main-hall"></div>
+                    <div class="hall-info">
+                        <h3>Main Hall</h3>
+                        <p class="capacity">Capacity: 500 People</p>
+                        <p class="price">Starting from <strong>15,000 ETB</strong></p>
+                        <ul class="features">
+                            <li>✓ Air Conditioning</li>
+                            <li>✓ Sound System</li>
+                            <li>✓ Projector & Screen</li>
+                            <li>✓ Stage Area</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-secondary">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Café Hall -->
+                <div class="hall-card">
+                    <div class="hall-image cafe-hall"></div>
+                    <div class="hall-info">
+                        <h3>Café Hall</h3>
+                        <p class="capacity">Capacity: 150 People</p>
+                        <p class="price">Starting from <strong>8,000 ETB</strong></p>
+                        <ul class="features">
+                            <li>✓ Air Conditioning</li>
+                            <li>✓ Wi-Fi Access</li>
+                            <li>✓ Catering Area</li>
+                            <li>✓ Comfortable Seating</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-secondary">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Corridor Hall -->
+                <div class="hall-card">
+                    <div class="hall-image corridor-hall"></div>
+                    <div class="hall-info">
+                        <h3>Corridor Hall</h3>
+                        <p class="capacity">Capacity: 100 People</p>
+                        <p class="price">Starting from <strong>5,000 ETB</strong></p>
+                        <ul class="features">
+                            <li>✓ Natural Lighting</li>
+                            <li>✓ Wi-Fi Access</li>
+                            <li>✓ Flexible Layout</li>
+                            <li>✓ Parking Available</li>
+                        </ul>
+                        <a href="#booking" class="btn btn-secondary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Make a Reservation</h2>
+            <div class="booking-form-container">
+                <div class="booking-form">
+                    <h3>Request a Reservation</h3>
+                    <p>Complete this form to prepare a reservation request for the hall manager. Your email app will open with the details for you to send.</p>
+                    <form action="mailto:halls@heuc.edu.et" method="post" enctype="text/plain">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-name">Full name</label>
+                                <input type="text" id="customer-name" name="Full name" autocomplete="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-email">Email address</label>
+                                <input type="email" id="customer-email" name="Email" autocomplete="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-phone">Phone number</label>
+                                <input type="tel" id="customer-phone" name="Phone" autocomplete="tel" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hall">Preferred hall</label>
+                                <select id="hall" name="Preferred hall" required>
+                                    <option value="" selected disabled>Select a hall</option>
+                                    <option value="Main Hall">Main Hall</option>
+                                    <option value="Café Hall">Café Hall</option>
+                                    <option value="Corridor Hall">Corridor Hall</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="event-date">Event date</label>
+                                <input type="date" id="event-date" name="Event date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guest-count">Number of guests</label>
+                                <input type="number" id="guest-count" name="Number of guests" min="1" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="event-details">Event type and additional details</label>
+                            <textarea id="event-details" name="Event details" rows="4" required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn btn-outline" type="reset">Reset Form</button>
+                            <button class="btn btn-primary" type="submit">Send Reservation Request</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="booking-info">
+                    <h3>Important Information</h3>
+                    <ul>
+                        <li>All reservations are subject to approval by the hall manager</li>
+                        <li>Payment must be completed within 48 hours of approval</li>
+                        <li>Cancellations must be made at least 7 days in advance</li>
+                        <li>For urgent bookings, please contact us directly</li>
+                    </ul>
+                    <div class="contact-info">
+                        <h4>Contact Us</h4>
+                        <p><strong>Phone:</strong> +251-11-XXX-XXXX</p>
+                        <p><strong>Email:</strong> halls@heuc.edu.et</p>
+                        <p><strong>Location:</strong> Lebu area, Lafto Sub-City, Addis Ababa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Hope Enterprise University College</h2>
+            <p class="about-text">
+                Hope Enterprise University College (HEUC) is a private higher education institution 
+                located in Addis Ababa, Ethiopia. We offer three premium halls for various events 
+                and ceremonies. Contact the hall manager to check availability and ask about 
+                reserving your preferred hall.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About HEUC</h3>
+                    <p>Hope Enterprise University College provides quality education and excellent facilities for events and gatherings.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#halls">Our Halls</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Lebu area, Lafto Sub-City</p>
+                    <p>Addis Ababa, Ethiopia</p>
+                    <p>Phone: +251-11-XXX-XXXX</p>
+                    <p>Email: info@heuc.edu.et</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hope Enterprise University College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
